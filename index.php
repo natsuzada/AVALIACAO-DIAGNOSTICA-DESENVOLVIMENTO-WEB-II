@@ -39,9 +39,9 @@
                 echo "<strong> $num x $i = $resultado - ";
 
          if ($resultado % 2 == 0) {
-                echo "Impar<br>";
+                echo "Par<br>";
             } else {
-                echo "Par<br></strong>";
+                echo "Impar<br></strong>";
             }
         }
 
