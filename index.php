@@ -1,4 +1,16 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AVALIAÇÃO DIAGNOSTICA - Desenvolvimento Web II</title>
+</head>
+
+
 <?php
+
+                                    //!-- QUESTÃO 1 --!
+
         echo "<strong>Questão 1<br><br></strong>";
 
         $temperatura1 = 12;
@@ -26,7 +38,7 @@
         echo "<br><strong>Média das temperaturas: " . number_format($media, 2, ',', '.') . " °C</strong>";
 
 
-
+                                      //!-- QUESTÃO 2 --!
 
         echo "<br><br><br><strong>Questão 2<br><br></strong>";
 
@@ -45,7 +57,7 @@
             }
         }
 
-
+                                    //!-- QUESTÃO 3 --!
 
 
         echo "<br><br><strong>Questão 3<br><br></strong>";
@@ -69,6 +81,7 @@
             }
 
 
+                                    //!-- QUESTÃO 4 --!
 
 
         echo "<br><br><br><strong>Questão 4<br><br></strong>";
